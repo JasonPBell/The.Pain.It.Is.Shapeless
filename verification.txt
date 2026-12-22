@@ -1,0 +1,265 @@
+Version 2.0 verification — 2026-12-22
+
+Lean compiler: v4.34.1; Mathlib cache v4.34.1.
+60 source modules; 60 successfully produced .olean files.
+15 new modules and updated aggregate compiled directly with the pinned toolchain.
+44 previous source modules byte-identical to the checked v1.0 project.
+No fresh Lake build was run.
+No sorry/admit/custom axiom declarations in the source.
+
+FINAL AGGREGATE KERNEL AXIOM AUDIT
+
+'FrobeniusSubspace.rational_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldPBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldPlace_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldDegree_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldOrder_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldBoundedPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.affineNormDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.relNorm_eq_pow_of_separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.weightedLocalFieldNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_uniform_integral_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.dedekindOrder_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.chartLocalNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rationalZeroOrder_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldLocalNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldProductFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.norm_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldNorthcott' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionField_sst_integer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionField_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_separatingFunctionFieldPresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusSubspace.functionField_schmidt_subspace_theorem_of_trdeg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusSubspace.multiProductFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.multiNorthcott' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.multiPBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.multiModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.multi_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.normalizedOrder_on_DVR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.localExtensionNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.extensionProductFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.extensionNorthcott' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.extensionFiniteModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.extensionInfinityModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.multivariateExtension_schmidt_subspace_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusSubspace.exists_separatingMultivariatePresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.finitelyGenerated_schmidt_subspace_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusSubspace.finite_of_fg_trdeg_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.finiteTrdegZero_no_large_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PRIOR VERSION 1.0 VERIFICATION
+
+Lean:
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Direct source compilation, no prior project .oleans:
+=== FrobeniusCore ===
+'FrobeniusSubspace.monomialJets_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.jet_linearIndependent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_relation_of_jet_dependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.jetMatrix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.cramer_power_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.det_scaled_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.eventually_independent_over_powerField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.intersection_powerField_of_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.eventually_nonzero_power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskian_pole_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.jetLinearMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_relation_of_jet_rank_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.selected_jet_minor_power_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.jet_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.root_height_bound' depends on axioms: [propext, Quot.sound]
+=== FrobeniusTaylor ===
+'FrobeniusSubspace.jet_basis_product_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.jet_product_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.taylorRingHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.taylorMatrix_mul_jetMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.taylorMatrix_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusWronskian ===
+'FrobeniusSubspace.greedyRows_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.greedyRows_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.greedyRows_rowAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.greedy_compressed_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.greedy_minor_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskianRows_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskianRows_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskian_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskianWeight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_wronskian_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusHeights ===
+'FrobeniusSubspace.HeightSystem.height_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.HeightSystem.height_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskian_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskian_local_bound_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.val_det_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_tuple_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRelations ===
+'FrobeniusSubspace.wronskian_columns_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskian_cramer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.wronskian_ratio_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_bounded_frobenius_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_uniform_bounded_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_finite_relation_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusFullRank ===
+'FrobeniusSubspace.val_det_row_col_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.HeightSystem.tupleHeight_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.full_rank_local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.full_rank_gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rank_defect_of_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusAmplification ===
+'FrobeniusSubspace.exists_matrix_extending_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.amplified_forms_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.amplified_evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_amplified_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.selected_gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.amplifiedGain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.amplified_full_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.amplified_rank_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusCover ===
+'FrobeniusSubspace.blockNormal_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.amplified_rank_defect_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_amplified_hyperplane_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusScale ===
+'FrobeniusSubspace.exists_frobenius_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.scaled_proximity_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_scaled_hyperplane_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusDigits ===
+'FrobeniusSubspace.uniJet_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.monomialJets_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.jet_digit_of_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusLocalDerivatives ===
+'FrobeniusSubspace.integralJetBound_of_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.relativeJetBound_of_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusLocalModels ===
+'FrobeniusSubspace.exists_digit_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.integralDigitBound_of_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.relativeDigitBound_of_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_uniform_jet_bounds_of_finite_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== FrobeniusAffineModels ===
+'FrobeniusSubspace.affine_frobenius_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.localize_affine_frobenius_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.chart_integral_frobenius_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_uniform_jet_bounds_of_affine_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== FrobeniusGeometricCover ===
+'FrobeniusSubspace.exists_scaled_hyperplane_cover_of_affine_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== FrobeniusAuxiliarySpaces ===
+'FrobeniusSubspace.exists_small_growth_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.auxSpace_mul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_auxiliary_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusConstructedCover ===
+'FrobeniusSubspace.exists_scaled_cover_without_auxiliary_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== FrobeniusPowerBases ===
+'FrobeniusSubspace.rootSum_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_power_monomial_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusConstants ===
+'FrobeniusSubspace.mem_intrinsicConstants_iff_height_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.intrinsicConstants_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.finite_subfield_exists_p_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.finite_subfield_val_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusIntrinsicCover ===
+'FrobeniusSubspace.exists_scaled_cover_from_height_and_p_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== FrobeniusDescent ===
+'FrobeniusSubspace.orbitSum_zero_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.orbitRatio_mem_subfield_of_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.orbitRatio_galois_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.blockNormal_two_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_constant_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRectangles ===
+'FrobeniusSubspace.exists_low_strip_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusPolynomialHeight ===
+'FrobeniusSubspace.HeightSystem.height_bivariate_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusHeightComparison ===
+'FrobeniusSubspace.eventually_height_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.normalized_height_limit_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusOrbitRings ===
+'FrobeniusSubspace.isOrbitRatio_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.eventually_eval_ne_zero_of_minimal_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== FrobeniusSpecialization ===
+'FrobeniusSubspace.tendsto_frobenius_specialization_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRationalValuations ===
+'FrobeniusSubspace.rationalFiniteOrder_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRationalHeight ===
+'FrobeniusSubspace.rationalProductFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rationalHeight_eq_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rationalNorthcott' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRationalCharts ===
+'FrobeniusSubspace.rationalModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rationalUniformizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRationalPBasis ===
+'FrobeniusSubspace.rationalPBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== FrobeniusRationalSST ===
+'FrobeniusSubspace.rational_sst_integer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rational_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 30 modules compiled successfully.
+
+=== General-field extension, Lean 4.34.1, Mathlib 4.34.1 ===
+All nine new modules compiled. Aggregate axiom audit:
+'FrobeniusSubspace.rational_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldPBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldPlace_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldDegree_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldOrder_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldBoundedPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.affineNormDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.relNorm_eq_pow_of_separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.weightedLocalFieldNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_uniform_integral_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All 39 source modules compiled in the original checking environment.
+
+=== Version 1.0.0 fresh local verification — December 22, 2026 ===
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: v4.34.1, matching source and library cache.
+All 39 original modules were compiled directly using lean -o in topological order; all succeeded.
+All 6 new modules compiled using lean -o. The updated aggregate then compiled successfully.
+The following transcript is the freshly checked aggregate axiom audit:
+'FrobeniusSubspace.rational_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldPBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldModels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldPlace_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldDegree_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldOrder_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldBoundedPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.affineNormDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.relNorm_eq_pow_of_separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.weightedLocalFieldNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_uniform_integral_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.dedekindOrder_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.chartLocalNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.rationalZeroOrder_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldLocalNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldProductFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.norm_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionFieldNorthcott' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionField_sst_integer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.functionField_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusSubspace.exists_separatingFunctionFieldPresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusSubspace.functionField_schmidt_subspace_theorem_of_trdeg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+All 45 Lean source modules checked. No sorry/admit/axiom declarations introduced.
+The build was verified via direct lean invocations with the pinned Mathlib cache, not a fresh lake build.

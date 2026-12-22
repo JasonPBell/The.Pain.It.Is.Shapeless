@@ -1,0 +1,188 @@
+name = "FrobeniusFunctionFieldProject"
+version = "2.0.0"
+defaultTargets = ["FrobeniusFunctionFieldFoundation"]
+
+[[lean_lib]]
+name = "FrobeniusAffineModels"
+
+[[lean_lib]]
+name = "FrobeniusAmplification"
+
+[[lean_lib]]
+name = "FrobeniusAuxiliarySpaces"
+
+[[lean_lib]]
+name = "FrobeniusBoundedPoles"
+
+[[lean_lib]]
+name = "FrobeniusConstants"
+
+[[lean_lib]]
+name = "FrobeniusConstructedCover"
+
+[[lean_lib]]
+name = "FrobeniusCore"
+
+[[lean_lib]]
+name = "FrobeniusCover"
+
+[[lean_lib]]
+name = "FrobeniusDedekindCharts"
+
+[[lean_lib]]
+name = "FrobeniusDescent"
+
+[[lean_lib]]
+name = "FrobeniusDigits"
+
+[[lean_lib]]
+name = "FrobeniusDivisorDegrees"
+
+[[lean_lib]]
+name = "FrobeniusFullRank"
+
+[[lean_lib]]
+name = "FrobeniusFunctionFieldCharts"
+
+[[lean_lib]]
+name = "FrobeniusFunctionFieldFoundation"
+
+[[lean_lib]]
+name = "FrobeniusGeometricCover"
+
+[[lean_lib]]
+name = "FrobeniusHeightComparison"
+
+[[lean_lib]]
+name = "FrobeniusHeights"
+
+[[lean_lib]]
+name = "FrobeniusIntrinsicCover"
+
+[[lean_lib]]
+name = "FrobeniusInverseParameter"
+
+[[lean_lib]]
+name = "FrobeniusLocalDerivatives"
+
+[[lean_lib]]
+name = "FrobeniusLocalModels"
+
+[[lean_lib]]
+name = "FrobeniusLocalNorms"
+
+[[lean_lib]]
+name = "FrobeniusOrbitRings"
+
+[[lean_lib]]
+name = "FrobeniusPolynomialHeight"
+
+[[lean_lib]]
+name = "FrobeniusPowerBases"
+
+[[lean_lib]]
+name = "FrobeniusRationalCharts"
+
+[[lean_lib]]
+name = "FrobeniusRationalHeight"
+
+[[lean_lib]]
+name = "FrobeniusRationalPBasis"
+
+[[lean_lib]]
+name = "FrobeniusRationalSST"
+
+[[lean_lib]]
+name = "FrobeniusRationalValuations"
+
+[[lean_lib]]
+name = "FrobeniusRectangles"
+
+[[lean_lib]]
+name = "FrobeniusRelations"
+
+[[lean_lib]]
+name = "FrobeniusScale"
+
+[[lean_lib]]
+name = "FrobeniusSeparableNorm"
+
+[[lean_lib]]
+name = "FrobeniusSeparablePBasis"
+
+[[lean_lib]]
+name = "FrobeniusSpecialization"
+
+[[lean_lib]]
+name = "FrobeniusTaylor"
+
+[[lean_lib]]
+name = "FrobeniusWronskian"
+
+[[lean_lib]]
+name = "FrobeniusNormTransport"
+
+[[lean_lib]]
+name = "FrobeniusBasePlace"
+
+[[lean_lib]]
+name = "FrobeniusGlobalHeight"
+
+[[lean_lib]]
+name = "FrobeniusFunctionFieldNorthcott"
+
+[[lean_lib]]
+name = "FrobeniusFunctionFieldSST"
+
+[[lean_lib]]
+name = "FrobeniusSeparatingPresentation"
+
+[[lean_lib]]
+name = "FrobeniusDiscreteModels"
+
+[[lean_lib]]
+name = "FrobeniusExtensionHeight"
+
+[[lean_lib]]
+name = "FrobeniusExtensionInfinity"
+
+[[lean_lib]]
+name = "FrobeniusExtensionModels"
+
+[[lean_lib]]
+name = "FrobeniusFinitelyGeneratedSST"
+
+[[lean_lib]]
+name = "FrobeniusGeneralNorthcott"
+
+[[lean_lib]]
+name = "FrobeniusLocalExtension"
+
+[[lean_lib]]
+name = "FrobeniusMultivariateCharts"
+
+[[lean_lib]]
+name = "FrobeniusMultivariateExtensionSST"
+
+[[lean_lib]]
+name = "FrobeniusMultivariateHeight"
+
+[[lean_lib]]
+name = "FrobeniusMultivariatePBasis"
+
+[[lean_lib]]
+name = "FrobeniusMultivariatePresentation"
+
+[[lean_lib]]
+name = "FrobeniusMultivariateSST"
+
+[[lean_lib]]
+name = "FrobeniusMultivariateValuations"
+
+[[lean_lib]]
+name = "FrobeniusUnweightedNorm"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.1"

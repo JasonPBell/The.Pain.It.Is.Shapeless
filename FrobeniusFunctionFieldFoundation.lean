@@ -1,0 +1,54 @@
+import FrobeniusRationalSST
+import FrobeniusLocalNorms
+import FrobeniusBoundedPoles
+import FrobeniusSeparatingPresentation
+import FrobeniusFinitelyGeneratedSST
+
+/-! The scaled Schmidt subspace theorem for finitely generated extensions of finite fields.
+
+This aggregate imports the complete rational and transcendence-degree-one
+theorems, and the arbitrary finite-transcendence-degree generalization,
+including the global product formula, Northcott finiteness and separating
+presentation over a finite ground field.
+-/
+
+#print axioms FrobeniusSubspace.rational_schmidt_subspace_theorem
+#print axioms FrobeniusSubspace.functionFieldPBasis
+#print axioms FrobeniusSubspace.functionFieldModels
+#print axioms FrobeniusSubspace.functionFieldPlace_uniformizer
+#print axioms FrobeniusSubspace.functionFieldDegree_pos
+#print axioms FrobeniusSubspace.functionFieldOrder_finite
+#print axioms FrobeniusSubspace.functionFieldBoundedPlaces
+#print axioms FrobeniusSubspace.affineNormDegree
+#print axioms FrobeniusSubspace.relNorm_eq_pow_of_separable
+#print axioms FrobeniusSubspace.weightedLocalFieldNorm
+#print axioms FrobeniusSubspace.exists_uniform_integral_multiple
+
+#print axioms FrobeniusSubspace.dedekindOrder_equiv
+#print axioms FrobeniusSubspace.chartLocalNorm
+#print axioms FrobeniusSubspace.rationalZeroOrder_invert
+#print axioms FrobeniusSubspace.functionFieldLocalNorm
+#print axioms FrobeniusSubspace.functionFieldProductFormula
+#print axioms FrobeniusSubspace.norm_height_le
+#print axioms FrobeniusSubspace.functionFieldNorthcott
+#print axioms FrobeniusSubspace.functionField_sst_integer_margin
+#print axioms FrobeniusSubspace.functionField_schmidt_subspace_theorem
+#print axioms FrobeniusSubspace.exists_separatingFunctionFieldPresentation
+#print axioms FrobeniusSubspace.functionField_schmidt_subspace_theorem_of_trdeg_one
+
+#print axioms FrobeniusSubspace.multiProductFormula
+#print axioms FrobeniusSubspace.multiNorthcott
+#print axioms FrobeniusSubspace.multiPBasis
+#print axioms FrobeniusSubspace.multiModels
+#print axioms FrobeniusSubspace.multi_schmidt_subspace_theorem
+#print axioms FrobeniusSubspace.normalizedOrder_on_DVR
+#print axioms FrobeniusSubspace.localExtensionNorm
+#print axioms FrobeniusSubspace.extensionProductFormula
+#print axioms FrobeniusSubspace.extensionNorthcott
+#print axioms FrobeniusSubspace.extensionFiniteModels
+#print axioms FrobeniusSubspace.extensionInfinityModels
+#print axioms FrobeniusSubspace.multivariateExtension_schmidt_subspace_theorem
+#print axioms FrobeniusSubspace.exists_separatingMultivariatePresentation
+#print axioms FrobeniusSubspace.finitelyGenerated_schmidt_subspace_theorem
+#print axioms FrobeniusSubspace.finite_of_fg_trdeg_zero
+#print axioms FrobeniusSubspace.finiteTrdegZero_no_large_height
