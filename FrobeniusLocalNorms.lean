@@ -1,5 +1,10 @@
-import FrobeniusDivisorDegrees
-import FrobeniusSeparableNorm
+module
+
+public import FrobeniusDivisorDegrees
+public import FrobeniusSeparableNorm
+
+@[expose] public section
+
 
 /-! The norm-order identity at one prime of a finite separable
 extension of Dedekind domains. -/

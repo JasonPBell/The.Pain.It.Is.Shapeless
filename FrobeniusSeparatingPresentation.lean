@@ -1,5 +1,10 @@
-import FrobeniusFunctionFieldSST
-import Mathlib.FieldTheory.SeparablyGenerated
+module
+
+public import FrobeniusFunctionFieldSST
+public import Mathlib.FieldTheory.SeparablyGenerated
+
+@[expose] public section
+
 
 /-! Remove the need to supply a separating parameter by hand when the
 extension is essentially of finite type and has transcendence degree one. -/

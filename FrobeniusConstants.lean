@@ -1,5 +1,10 @@
-import FrobeniusPowerBases
-import Mathlib.FieldTheory.Finite.Basic
+module
+
+public import FrobeniusPowerBases
+public import Mathlib.FieldTheory.Finite.Basic
+
+@[expose] public section
+
 
 /-!
 # Intrinsic finite constant field from a Northcott height

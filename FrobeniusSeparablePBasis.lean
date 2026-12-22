@@ -1,5 +1,10 @@
-import FrobeniusRationalSST
-import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
+module
+
+public import FrobeniusRationalSST
+public import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
+
+@[expose] public section
+
 
 /-! A monomial p-basis passes from a field to a finite separable extension.
 The proof uses the basis obtained by taking p-th powers of a basis of the

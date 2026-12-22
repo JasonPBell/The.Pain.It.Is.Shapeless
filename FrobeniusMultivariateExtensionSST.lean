@@ -1,6 +1,11 @@
-import FrobeniusExtensionInfinity
-import FrobeniusMultivariateSST
-import FrobeniusMultivariatePresentation
+module
+
+public import FrobeniusExtensionInfinity
+public import FrobeniusMultivariateSST
+public import FrobeniusMultivariatePresentation
+
+@[expose] public section
+
 
 /-! The noneffective scaled Schmidt subspace theorem for finite separable
 extensions of multivariate rational function fields over finite fields. -/

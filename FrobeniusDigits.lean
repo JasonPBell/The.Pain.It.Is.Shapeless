@@ -1,5 +1,10 @@
-import FrobeniusTaylor
-import Mathlib.Algebra.Polynomial.Expand
+module
+
+public import FrobeniusTaylor
+public import Mathlib.Algebra.Polynomial.Expand
+
+@[expose] public section
+
 
 /-!
 # Frobenius-digit formula for truncated Hasse derivatives

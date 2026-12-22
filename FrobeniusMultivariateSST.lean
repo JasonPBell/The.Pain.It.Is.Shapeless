@@ -1,5 +1,10 @@
-import FrobeniusMultivariateCharts
-import FrobeniusFunctionFieldSST
+module
+
+public import FrobeniusMultivariateCharts
+public import FrobeniusFunctionFieldSST
+
+@[expose] public section
+
 
 /-! The scaled subspace theorem over a purely transcendental extension of a finite field. -/
 noncomputable section

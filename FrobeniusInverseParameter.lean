@@ -1,4 +1,9 @@
-import FrobeniusDedekindCharts
+module
+
+public import FrobeniusDedekindCharts
+
+@[expose] public section
+
 
 /-! The change of affine parameter t ↔ 1/t on the rational function field. -/
 noncomputable section

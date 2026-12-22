@@ -1,4 +1,9 @@
-import FrobeniusRationalHeight
+module
+
+public import FrobeniusRationalHeight
+
+@[expose] public section
+
 
 noncomputable section
 open scoped BigOperators Polynomial RatFunc WithZero Classical

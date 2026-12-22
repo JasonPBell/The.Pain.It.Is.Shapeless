@@ -1,4 +1,9 @@
-import FrobeniusOrbitRings
+module
+
+public import FrobeniusOrbitRings
+
+@[expose] public section
+
 
 /-! # Frobenius-graph height specialization without the Hodge index theorem
 

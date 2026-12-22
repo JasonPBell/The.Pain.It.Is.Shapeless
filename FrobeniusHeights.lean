@@ -1,5 +1,11 @@
-import FrobeniusWronskian
-import Mathlib.RingTheory.Valuation.Basic
+module
+
+public import FrobeniusWronskian
+public import Mathlib.RingTheory.Valuation.Basic
+public import Mathlib.Algebra.FiniteSupport.Basic
+
+@[expose] public section
+
 
 /-!
 # Local Wronskian estimates and height bounds

@@ -1,4 +1,9 @@
-import FrobeniusAuxiliarySpaces
+module
+
+public import FrobeniusAuxiliarySpaces
+
+@[expose] public section
+
 
 /-!
 # From a p-basis to bases at all Frobenius levels

@@ -1,4 +1,9 @@
-import FrobeniusFunctionFieldNorthcott
+module
+
+public import FrobeniusFunctionFieldNorthcott
+
+@[expose] public section
+
 
 /-! Dimension-independent transfer of product formulas and Northcott finiteness. -/
 noncomputable section

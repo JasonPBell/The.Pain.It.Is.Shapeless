@@ -1,5 +1,10 @@
-import FrobeniusScale
-import FrobeniusAffineModels
+module
+
+public import FrobeniusScale
+public import FrobeniusAffineModels
+
+@[expose] public section
+
 
 /-! # The scaled subspace theorem from finite affine models -/
 noncomputable section

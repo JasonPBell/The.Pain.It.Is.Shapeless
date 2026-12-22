@@ -1,8 +1,13 @@
-import FrobeniusGeneralNorthcott
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import Mathlib.RingTheory.Localization.NumDen
-import Mathlib.RingTheory.Valuation.ExtendToLocalization
-import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
+module
+
+public import FrobeniusGeneralNorthcott
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.RingTheory.Localization.NumDen
+public import Mathlib.RingTheory.Valuation.ExtendToLocalization
+public import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
+
+@[expose] public section
+
 
 /-! Orders at normalized irreducibles and the total-degree place at infinity. -/
 noncomputable section

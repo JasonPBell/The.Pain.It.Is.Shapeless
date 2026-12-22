@@ -1,9 +1,14 @@
-import Mathlib.Algebra.CharP.Frobenius
-import Mathlib.Algebra.Field.Subfield.Basic
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.CharP.Frobenius
+public import Mathlib.Algebra.Field.Subfield.Basic
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-!
 # Algebraic core of the positive-characteristic subspace theorem

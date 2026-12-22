@@ -1,4 +1,9 @@
-import FrobeniusHeightComparison
+module
+
+public import FrobeniusHeightComparison
+
+@[expose] public section
+
 
 /-! # The rings of Frobenius sums and eventual ratios
 

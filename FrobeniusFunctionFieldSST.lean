@@ -1,5 +1,10 @@
-import FrobeniusFunctionFieldNorthcott
-import FrobeniusRationalSST
+module
+
+public import FrobeniusFunctionFieldNorthcott
+public import FrobeniusRationalSST
+
+@[expose] public section
+
 
 /-! # The noneffective scaled subspace theorem over global function fields
 

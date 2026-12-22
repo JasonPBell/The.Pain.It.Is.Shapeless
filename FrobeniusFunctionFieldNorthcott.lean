@@ -1,6 +1,11 @@
-import FrobeniusGlobalHeight
-import Mathlib.LinearAlgebra.Charpoly.Basic
-import Mathlib.Algebra.Polynomial.Roots
+module
+
+public import FrobeniusGlobalHeight
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.Algebra.Polynomial.Roots
+
+@[expose] public section
+
 
 /-! Northcott by interpolation of the characteristic polynomial.
 This does not require comparing the valuations on the chart overlap. -/

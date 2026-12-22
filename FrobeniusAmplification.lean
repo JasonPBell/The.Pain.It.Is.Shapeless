@@ -1,4 +1,9 @@
-import FrobeniusFullRank
+module
+
+public import FrobeniusFullRank
+
+@[expose] public section
+
 
 /-!
 # Auxiliary-space amplification

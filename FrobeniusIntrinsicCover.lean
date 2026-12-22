@@ -1,5 +1,10 @@
-import FrobeniusConstructedCover
-import FrobeniusConstants
+module
+
+public import FrobeniusConstructedCover
+public import FrobeniusConstants
+
+@[expose] public section
+
 
 /-! # The scaled cover with intrinsic constants and one p-basis -/
 noncomputable section

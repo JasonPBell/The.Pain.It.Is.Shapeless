@@ -1,6 +1,11 @@
-import FrobeniusInverseParameter
-import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-import Mathlib.RingTheory.AdjoinRoot
+module
+
+public import FrobeniusInverseParameter
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.RingTheory.AdjoinRoot
+
+@[expose] public section
+
 
 /-! The two genuine integral closures associated to a finite separable
 extension of the rational function field. The data use independent

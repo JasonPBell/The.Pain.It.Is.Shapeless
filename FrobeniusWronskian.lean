@@ -1,4 +1,9 @@
-import FrobeniusTaylor
+module
+
+public import FrobeniusTaylor
+
+@[expose] public section
+
 
 /-!
 # Greedy row selection and Wronskian scaling

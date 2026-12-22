@@ -1,4 +1,9 @@
-import FrobeniusLocalModels
+module
+
+public import FrobeniusLocalModels
+
+@[expose] public section
+
 
 /-!
 # Frobenius finiteness for finitely generated affine models

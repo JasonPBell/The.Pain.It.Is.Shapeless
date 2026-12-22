@@ -1,6 +1,6 @@
 name = "FrobeniusFunctionFieldProject"
-version = "2.0.0"
-defaultTargets = ["FrobeniusFunctionFieldFoundation"]
+version = "2.1.0"
+defaultTargets = ["FrobeniusFunctionFieldFoundation", "Solution"]
 
 [[lean_lib]]
 name = "FrobeniusAffineModels"
@@ -182,7 +182,13 @@ name = "FrobeniusMultivariateValuations"
 [[lean_lib]]
 name = "FrobeniusUnweightedNorm"
 
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
 [[require]]
 name = "mathlib"
-git = "https://github.com/leanprover-community/mathlib4.git"
+git = "https://github.com/leanprover-community/mathlib4"
 rev = "v4.34.1"

@@ -1,5 +1,10 @@
-import FrobeniusLocalExtension
-import Mathlib.Algebra.Polynomial.Lifts
+module
+
+public import FrobeniusLocalExtension
+public import Mathlib.Algebra.Polynomial.Lifts
+
+@[expose] public section
+
 
 /-! Extend a height system using the normalized local DVR extensions and
 inertia-degree weights. Finite support is proved using the coefficients of

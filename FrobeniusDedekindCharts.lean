@@ -1,6 +1,11 @@
-import FrobeniusSeparablePBasis
-import Mathlib.RingTheory.FiniteType
-import Mathlib.RingTheory.DedekindDomain.Factorization
+module
+
+public import FrobeniusSeparablePBasis
+public import Mathlib.RingTheory.FiniteType
+public import Mathlib.RingTheory.DedekindDomain.Factorization
+
+@[expose] public section
+
 
 /-! Generic affine models of discrete valuations attached to Dedekind domains.
 Neither a height system nor Northcott is required for this construction. -/

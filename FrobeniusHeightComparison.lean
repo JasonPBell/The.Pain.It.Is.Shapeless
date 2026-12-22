@@ -1,5 +1,10 @@
-import FrobeniusPolynomialHeight
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import FrobeniusPolynomialHeight
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
+
 
 /-! # Algebraic height comparison and the leading specialization height
 

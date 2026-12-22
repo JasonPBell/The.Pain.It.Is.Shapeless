@@ -1,4 +1,9 @@
-import FrobeniusMultivariateExtensionSST
+module
+
+public import FrobeniusMultivariateExtensionSST
+
+@[expose] public section
+
 
 /-! The scaled SST for abstract finitely generated fields, without a
 specified transcendence basis. Positive transcendence degree is handled

@@ -1,4 +1,9 @@
-import FrobeniusRationalValuations
+module
+
+public import FrobeniusRationalValuations
+
+@[expose] public section
+
 
 noncomputable section
 open scoped BigOperators Polynomial RatFunc WithZero Classical

@@ -1,5 +1,10 @@
-import FrobeniusDigits
-import FrobeniusFullRank
+module
+
+public import FrobeniusDigits
+public import FrobeniusFullRank
+
+@[expose] public section
+
 
 /-!
 # Local Hasse derivative estimates from first-level coordinate bounds

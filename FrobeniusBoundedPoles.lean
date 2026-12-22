@@ -1,4 +1,9 @@
-import FrobeniusDivisorDegrees
+module
+
+public import FrobeniusDivisorDegrees
+
+@[expose] public section
+
 
 /-! Clearing all poles supported on a fixed finite set of primes of a
 Dedekind domain, uniformly for a bounded pole order. -/

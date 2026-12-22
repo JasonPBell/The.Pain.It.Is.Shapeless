@@ -1,4 +1,9 @@
-import FrobeniusRectangles
+module
+
+public import FrobeniusRectangles
+
+@[expose] public section
+
 
 /-! # Height estimates for bivariate polynomial ratios
 

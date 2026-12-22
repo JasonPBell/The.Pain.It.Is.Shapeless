@@ -1,10 +1,15 @@
+module
+
 /-
 Copyright (c) 2025 Xavier Roblot. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xavier Roblot
 -/
-import Mathlib.RingTheory.Ideal.Norm.RelNorm
-import Mathlib.FieldTheory.SeparableClosure
+public import Mathlib.RingTheory.Ideal.Norm.RelNorm
+public import Mathlib.FieldTheory.SeparableClosure
+
+@[expose] public section
+
 
 /-! Adapted from Mathlib.RingTheory.NormalClosure: only separability
 of the fraction field extension, rather than perfection of its base,

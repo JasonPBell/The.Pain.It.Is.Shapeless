@@ -1,5 +1,10 @@
-import FrobeniusGeometricCover
-import Mathlib.Analysis.SpecificLimits.Normed
+module
+
+public import FrobeniusGeometricCover
+public import Mathlib.Analysis.SpecificLimits.Normed
+
+@[expose] public section
+
 
 /-!
 # Auxiliary spaces without Hilbert polynomials

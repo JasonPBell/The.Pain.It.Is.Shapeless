@@ -1,4 +1,9 @@
-import FrobeniusRelations
+module
+
+public import FrobeniusRelations
+
+@[expose] public section
+
 
 /-!
 # Full rank branch: column amplification and the product formula

@@ -1,5 +1,10 @@
-import FrobeniusIntrinsicCover
-import Mathlib.FieldTheory.Galois.Basic
+module
+
+public import FrobeniusIntrinsicCover
+public import Mathlib.FieldTheory.Galois.Basic
+
+@[expose] public section
+
 
 /-!
 # Algebraic descent of Frobenius-graph families

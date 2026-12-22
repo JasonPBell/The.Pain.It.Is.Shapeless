@@ -1,4 +1,9 @@
-import FrobeniusLocalDerivatives
+module
+
+public import FrobeniusLocalDerivatives
+
+@[expose] public section
+
 
 /-!
 # First-level coordinate bounds via finite integral Frobenius generators

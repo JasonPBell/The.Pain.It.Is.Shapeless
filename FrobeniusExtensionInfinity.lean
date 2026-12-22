@@ -1,4 +1,9 @@
-import FrobeniusExtensionModels
+module
+
+public import FrobeniusExtensionModels
+
+@[expose] public section
+
 
 /-! The finite affine model above the total-degree place at infinity. -/
 noncomputable section

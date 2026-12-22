@@ -1,7 +1,12 @@
-import FrobeniusDiscreteModels
-import FrobeniusUnweightedNorm
-import FrobeniusNormTransport
-import Mathlib.RingTheory.Valuation.AlgebraInstances
+module
+
+public import FrobeniusDiscreteModels
+public import FrobeniusUnweightedNorm
+public import FrobeniusNormTransport
+public import Mathlib.RingTheory.Valuation.AlgebraInstances
+
+@[expose] public section
+
 
 /-! Local extensions of a normalized discrete valuation along a finite
 separable field extension. The residue fields need not be finite. -/

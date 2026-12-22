@@ -1,5 +1,10 @@
-import FrobeniusMultivariateHeight
-import Mathlib.RingTheory.MvPolynomial.Expand
+module
+
+public import FrobeniusMultivariateHeight
+public import Mathlib.RingTheory.MvPolynomial.Expand
+
+@[expose] public section
+
 
 /-! The monomials of exponent less than p are a basis over p-th powers
 in an arbitrary finitely generated rational function field. -/

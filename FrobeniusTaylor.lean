@@ -1,7 +1,12 @@
-import FrobeniusCore
-import Mathlib.RingTheory.Polynomial.Basic
-import Mathlib.Algebra.Polynomial.Coeff
-import Mathlib.LinearAlgebra.Basis.Bilinear
+module
+
+public import FrobeniusCore
+public import Mathlib.RingTheory.Polynomial.Basic
+public import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.LinearAlgebra.Basis.Bilinear
+
+@[expose] public section
+
 
 /-!
 # Truncated Taylor product rule

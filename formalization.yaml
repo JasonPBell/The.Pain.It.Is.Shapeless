@@ -1,0 +1,135 @@
+version: "v0.4"
+project:
+  name: "A scaled Frobenius subspace theorem over finitely generated fields"
+  description: >-
+    A Lean 4 formalization of a noneffective positive-characteristic analogue
+    of Schmidt's subspace theorem over every finitely generated extension K
+    of a finite field k. In positive transcendence degree it constructs a
+    compatible separating rational-function-field presentation and uses the
+    height obtained from its irreducible-polynomial places and total-degree
+    infinity place, extended to K with inertia-degree weights. For every
+    finite family of bases of linear forms and positive real epsilon, all
+    sufficiently large-height exceptional tuples lie on hyperplanes with
+    nonzero normal M u^(q^e), where q is the size of k, M is fixed, u runs
+    over a finite set, and q^e is comparable to the projective height in
+    the precise sense of the theorem. The zero-transcendence-degree case
+    is finite. The formalization does not assert effectivity or the
+    irrationality-exponent applications of the source manuscript.
+  authors:
+    - "Jason P. Bell"
+  responsible_maintainers:
+    - "Jason P. Bell"
+  license: "Apache-2.0"
+
+sources:
+  - title: "An effective subspace theorem in positive characteristic and the rationality of irrationality exponents"
+    authors:
+      - "Jason P. Bell"
+    type: "paper"
+    location: "Theorem 1 (main scaled subspace theorem); manuscript dated 22 December 2026"
+    relationship: "adapts"
+    author_endorsement: "participated"
+    note: >-
+      A manuscript supplied by Bell during development, not assigned a
+      public identifier here. The proofs of the manuscript's main results
+      were obtained by ChatGPT (Astra) under Bell's direction. The Lean
+      development adapts the scaled cover conclusion, using one explicitly
+      constructed rational-presentation height rather than an arbitrary
+      prescribed polarization; it gives existential, not effective, bounds.
+      It does not formalize the subsequent irrationality-exponent result.
+  - title: "Wronskians and linear independence in fields of prime characteristic"
+    authors: ["A. Garcia", "J. F. Voloch"]
+    type: "paper"
+    location: "Manuscripta Mathematica 59 (1987), 457–469"
+    relationship: "background"
+    note: "Context for the characteristic-p Wronskian method."
+  - title: "Linear equations over multiplicative groups, recurrences, and mixing I"
+    authors: ["H. Derksen", "D. Masser"]
+    type: "paper"
+    location: "Proceedings of the London Mathematical Society (3) 104 (2012), 1045–1083"
+    relationship: "background"
+    note: "Context for Frobenius orbit descriptions in positive characteristic."
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11J61", "11J68", "11J70", "11R58"]
+
+status:
+  scope: >-
+    The noneffective scaled matrix-cover form of the main theorem
+    for a constructed height in every positive finite transcendence degree,
+    and the degree-zero finiteness assertion.
+  main_results:
+    - declaration: "PalomarFrobenius.finitelyGenerated_schmidt_subspace_theorem"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+    - declaration: "PalomarFrobenius.finite_of_fg_trdeg_zero"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  sorry_count: 0
+  notes: >-
+    Both selected Solution declarations were compiled and audited in Lean
+    4.34.1. The two intentional statement holes in Challenge.lean are
+    separate from the proved Solution and its imports.
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT (Astra)", "ChatGPT (Sol)"]
+      framework: "ChatGPT"
+      tool_setup: >-
+        OpenAI research models (including Astra for the mathematical proof
+        of the source manuscript and Sol for exposition and Lean work).
+        The formalization and Palomar packaging were developed by ChatGPT
+        coding agents with Lean compiler feedback, under Bell's direction.
+  notes: >-
+    Bell posed the research question, directed the project, and worked on
+    exposition. AI supplied the proofs in the manuscript and the Lean
+    implementation, including the higher-transcendence-degree extension
+    and the standalone Challenge/Solution wrapper. The human author is
+    responsible for the submission; no independent human audit of the
+    entire Lean development is claimed.
+
+fidelity:
+  divergences: >-
+    The result is a noneffective adaptation of the manuscript. The
+    constructed places are normalized discrete valuations associated
+    to irreducible polynomials and total-degree infinity on a separating
+    rational-function field, with their extensions to K. No arbitrary
+    ample polarization, explicit computational bounds, or irrationality
+    spectrum theorem is claimed. The finite base field need not be the
+    entire algebraic constant field. No novelty or priority claim is made.
+
+related_formalizations:
+  - id: "https://github.com/JasonPBell/The.Pain.It.Is.Shapeless/tree/cc4df4df370155706eb7794b7e57a4e9880ad4d8"
+    relationship: "supersedes"
+    note: >-
+      Previous source release of the same development. The proof modules
+      were ported to the module system and the registry interface and
+      metadata were added; this is not a new claim of mathematical discovery.
+
+alignment:
+  namespace: "PalomarFrobenius"
+  statements:
+    - source: "Main scaled subspace theorem (Theorem 1), adapted"
+      lean: "PalomarFrobenius.finitelyGenerated_schmidt_subspace_theorem"
+      module: "Solution"
+      status: "proved"
+      note: "Constructed height only; existential bounds."
+    - source: "Transcendence-degree-zero case"
+      lean: "PalomarFrobenius.finite_of_fg_trdeg_zero"
+      module: "Solution"
+      status: "proved"
+      note: "A finitely generated algebraic extension of a finite field is finite."
+
+review:
+  status: "self-assessed"
+  notes: >-
+    Local Lean compilation and kernel axiom reporting were performed by the
+    coding agent. No independent peer or human review of the full formal
+    proof is claimed; Palomar's independent checks are pending.

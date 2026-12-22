@@ -1,4 +1,9 @@
-import FrobeniusMultivariatePBasis
+module
+
+public import FrobeniusMultivariatePBasis
+
+@[expose] public section
+
 
 /-! Two affine charts for the multivariate total-degree height. -/
 noncomputable section

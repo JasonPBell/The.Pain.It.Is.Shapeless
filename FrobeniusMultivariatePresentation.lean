@@ -1,6 +1,11 @@
-import FrobeniusMultivariateValuations
-import FrobeniusSeparatingPresentation
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+module
+
+public import FrobeniusMultivariateValuations
+public import FrobeniusSeparatingPresentation
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+
+@[expose] public section
+
 
 /-! Separating rational-function presentations in arbitrary finite transcendence degree. -/
 noncomputable section

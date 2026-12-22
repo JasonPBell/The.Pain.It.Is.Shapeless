@@ -1,4 +1,9 @@
-import FrobeniusHeights
+module
+
+public import FrobeniusHeights
+
+@[expose] public section
+
 
 /-!
 # The bounded-height Frobenius relation lemma

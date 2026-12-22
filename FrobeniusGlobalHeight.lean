@@ -1,4 +1,9 @@
-import FrobeniusBasePlace
+module
+
+public import FrobeniusBasePlace
+
+@[expose] public section
+
 
 /-! Product formula and height comparison via the local norm formulas. -/
 noncomputable section

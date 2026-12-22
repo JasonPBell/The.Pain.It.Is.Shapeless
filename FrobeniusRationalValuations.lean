@@ -1,7 +1,12 @@
-import FrobeniusIntrinsicCover
-import Mathlib.NumberTheory.FunctionField
-import Mathlib.RingTheory.DedekindDomain.AdicValuation
-import Mathlib.RingTheory.Polynomial.Basic
+module
+
+public import FrobeniusIntrinsicCover
+public import Mathlib.NumberTheory.FunctionField
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation
+public import Mathlib.RingTheory.Polynomial.Basic
+
+@[expose] public section
+
 
 /-! # The actual places of the rational function field
 

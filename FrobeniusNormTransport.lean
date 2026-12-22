@@ -1,5 +1,10 @@
-import FrobeniusLocalNorms
-import FrobeniusRationalHeight
+module
+
+public import FrobeniusLocalNorms
+public import FrobeniusRationalHeight
+
+@[expose] public section
+
 
 /-! Transport local norm identities to the given rational-field embedding. -/
 noncomputable section

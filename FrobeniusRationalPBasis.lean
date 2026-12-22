@@ -1,4 +1,9 @@
-import FrobeniusRationalCharts
+module
+
+public import FrobeniusRationalCharts
+
+@[expose] public section
+
 
 noncomputable section
 open scoped BigOperators Polynomial RatFunc WithZero Classical

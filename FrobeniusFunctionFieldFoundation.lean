@@ -1,8 +1,13 @@
-import FrobeniusRationalSST
-import FrobeniusLocalNorms
-import FrobeniusBoundedPoles
-import FrobeniusSeparatingPresentation
-import FrobeniusFinitelyGeneratedSST
+module
+
+public import FrobeniusRationalSST
+public import FrobeniusLocalNorms
+public import FrobeniusBoundedPoles
+public import FrobeniusSeparatingPresentation
+public import FrobeniusFinitelyGeneratedSST
+
+@[expose] public section
+
 
 /-! The scaled Schmidt subspace theorem for finitely generated extensions of finite fields.
 

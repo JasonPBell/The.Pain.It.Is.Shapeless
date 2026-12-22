@@ -1,4 +1,9 @@
-import FrobeniusAmplification
+module
+
+public import FrobeniusAmplification
+
+@[expose] public section
+
 
 /-! # Finite Frobenius hyperplane cover, conditional on the auxiliary data. -/
 

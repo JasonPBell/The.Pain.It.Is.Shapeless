@@ -1,5 +1,10 @@
-import FrobeniusExtensionHeight
-import Mathlib.RingTheory.Localization.Integral
+module
+
+public import FrobeniusExtensionHeight
+public import Mathlib.RingTheory.Localization.Integral
+
+@[expose] public section
+
 
 /-! Affine models upstairs: localization at valuation units, plus finite
 integral closures over the finite chart and the infinity DVR. -/

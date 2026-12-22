@@ -1,4 +1,9 @@
-import FrobeniusMultivariateValuations
+module
+
+public import FrobeniusMultivariateValuations
+
+@[expose] public section
+
 
 /-! The total-degree height on a rational function field in finitely many variables. -/
 noncomputable section

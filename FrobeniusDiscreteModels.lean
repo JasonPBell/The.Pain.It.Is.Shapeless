@@ -1,5 +1,10 @@
-import FrobeniusMultivariateCharts
-import Mathlib.RingTheory.Valuation.Discrete.Basic
+module
+
+public import FrobeniusMultivariateCharts
+public import Mathlib.RingTheory.Valuation.Discrete.Basic
+
+@[expose] public section
+
 
 /-! Recover the normalized DVR at any integer valuation with a uniformizer. -/
 noncomputable section

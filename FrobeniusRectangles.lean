@@ -1,6 +1,11 @@
-import FrobeniusDescent
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+module
+
+public import FrobeniusDescent
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+
+@[expose] public section
+
 
 /-! # Rectangular polynomial spaces and a low-strip identity
 

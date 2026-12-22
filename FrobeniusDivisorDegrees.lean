@@ -1,6 +1,11 @@
-import FrobeniusFunctionFieldCharts
-import Mathlib.LinearAlgebra.FreeModule.Norm
-import Mathlib.RingTheory.Ideal.Norm.RelNorm
+module
+
+public import FrobeniusFunctionFieldCharts
+public import Mathlib.LinearAlgebra.FreeModule.Norm
+public import Mathlib.RingTheory.Ideal.Norm.RelNorm
+
+@[expose] public section
+
 
 /-! Finite residue fields, divisor degrees and bounded sets of places. -/
 noncomputable section

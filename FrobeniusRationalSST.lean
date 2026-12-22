@@ -1,5 +1,10 @@
-import FrobeniusRationalPBasis
-import FrobeniusSpecialization
+module
+
+public import FrobeniusRationalPBasis
+public import FrobeniusSpecialization
+
+@[expose] public section
+
 
 /-! # The noneffective scaled subspace theorem over a rational function field
 

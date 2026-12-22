@@ -1,4 +1,9 @@
-import FrobeniusLocalNorms
+module
+
+public import FrobeniusLocalNorms
+
+@[expose] public section
+
 noncomputable section
 open scoped BigOperators Classical nonZeroDivisors
 open Function Set IsDedekindDomain

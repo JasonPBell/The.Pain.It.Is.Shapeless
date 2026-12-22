@@ -1,5 +1,74 @@
 # Frobenius subspace theorem over finitely generated fields
 
+Version 2.1.0 — December 22, 2026. Palomar submission layout.
+
+## Registry submission
+
+- The Challenge (`Challenge.lean`) imports only Mathlib. It defines the
+  actual normalized places, inertia-degree weights, projective logarithmic
+  height, proximity sum, and separating rational presentation. It contains
+  exactly two intentional theorem-statement holes, as required by the
+  Challenge/Solution workflow. Its auxiliary definitions and well-definedness
+  proofs are concrete.
+- `Solution.lean` proves exactly the same two statements, using the full
+  development. The principal result is
+  `PalomarFrobenius.finitelyGenerated_schmidt_subspace_theorem`,
+  with `PalomarFrobenius.finite_of_fg_trdeg_zero` covering the finite case.
+- The comparison configuration is `comparator.json`. Both declarations
+  are selected; no definition holes are used.
+- The Lean version is v4.34.1. Mathlib v4.34.1 is pinned at
+  `d13f23b723b8a846827a245b89c10fc7d3f11612`, and the manifest pins
+  Mathlib's dependencies.
+- Licence: Apache-2.0. See `formalization.yaml` for the provenance and
+  AI-assisted development disclosure.
+
+The standalone theorem uses a compatible separating presentation, whose
+existence is proved, and quantifies over all marked places and independent
+linear forms for its height. All constants defining orders and heights
+are fixed concretely; the theorem does not assume an abstract height
+system, Northcott, a p-basis, or local affine models. In degree zero the
+field itself is finite, and there are no positive-height solutions for
+the empty-place height.
+
+The mathematical source is Jason P. Bell's manuscript *An effective
+subspace theorem in positive characteristic and the rationality of
+irrationality exponents*, dated 22 December 2026. This formalization
+adapts its main scaled subspace theorem: it is noneffective and uses the
+specific height induced by a separating presentation, not an arbitrary
+prescribed projective model and ample polarization. Its bounds are
+existential. The manuscript's irrationality-exponent results are not
+claimed as formalized. No novelty or priority claim is made.
+
+The mathematical proofs in the source manuscript were obtained by ChatGPT
+(Astra) under Bell's direction. ChatGPT (Sol and coding agents) assisted
+with exposition and generated and checked the Lean development and
+registry wrapper. Bell posed the question and directed and maintains the
+project. No independent human review of all the code is claimed.
+
+## Local verification and rebuilding
+
+All 60 proof modules were recompiled after porting to the Lean module system.
+Both the independent Challenge and the Solution compiled and the two
+selected Solution theorems reported only `propext`, `Classical.choice`
+and `Quot.sound`. A separate local traversal of 30,250 reachable constants
+found no signature or definition-value mismatches (this was not the
+official Comparator run). Only the two intentional Challenge statements use
+`sorry`. The default Lake targets include the full proof and Solution.
+The Challenge can be checked separately.
+
+To rebuild from a checkout with Lean installed via elan:
+
+    lake exe cache get
+    lake build
+    lake build Challenge
+
+The checked-in manifest pins the dependencies. Local compilation used the
+pinned compiler and cached Mathlib modules directly in dependency order.
+A fresh networked Lake build and Palomar's official Comparator and
+independent-kernel verification have not yet been run.
+
+## Version 2.0 (historical)
+
 Version 2.0.0 — December 22, 2026.
 
 The noneffective scaled Schmidt subspace theorem is proved over every

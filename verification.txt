@@ -263,3 +263,141 @@ The following transcript is the freshly checked aggregate axiom audit:
 
 All 45 Lean source modules checked. No sorry/admit/axiom declarations introduced.
 The build was verified via direct lean invocations with the pinned Mathlib cache, not a fresh lake build.
+
+
+=== Palomar 2.1 verification (22 December 2026) ===
+All 60 original source modules were recompiled directly, from source,
+in dependency order using Lean v4.34.1 and Mathlib v4.34.1.
+Both new standalone modules were compiled separately, exit status 0.
+The Challenge imports only Mathlib and contains exactly two intentional
+statement placeholders. The Solution and all underlying proof modules
+contain no sorry, admit or custom axiom declarations.
+
+The local structural comparison independently loaded the compiled Challenge
+and Solution environments, started from both selected theorem signatures,
+and traversed their used constant types and values (excluding the proof
+values of the two designated theorem targets). This is a local diagnostic,
+not the official Palomar Comparator or independent kernel replay.
+Closure: 30250 constants, 0 mismatches
+
+Selected Solution axiom checks:
+'PalomarFrobenius.finitelyGenerated_schmidt_subspace_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarFrobenius.finite_of_fg_trdeg_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Module build status:
+CACHED FrobeniusCore
+CACHED FrobeniusSeparableNorm
+CACHED FrobeniusTaylor
+CACHED FrobeniusDigits
+CACHED FrobeniusWronskian
+START FrobeniusHeights
+OK FrobeniusHeights
+START FrobeniusRelations
+OK FrobeniusRelations
+START FrobeniusFullRank
+OK FrobeniusFullRank
+START FrobeniusLocalDerivatives
+START FrobeniusAmplification
+OK FrobeniusLocalDerivatives
+START FrobeniusLocalModels
+OK FrobeniusAmplification
+START FrobeniusCover
+OK FrobeniusCover
+START FrobeniusScale
+OK FrobeniusLocalModels
+START FrobeniusAffineModels
+OK FrobeniusScale
+OK FrobeniusAffineModels
+START FrobeniusGeometricCover
+OK FrobeniusGeometricCover
+START FrobeniusAuxiliarySpaces
+OK FrobeniusAuxiliarySpaces
+START FrobeniusPowerBases
+START FrobeniusConstructedCover
+OK FrobeniusPowerBases
+START FrobeniusConstants
+OK FrobeniusConstructedCover
+OK FrobeniusConstants
+START FrobeniusIntrinsicCover
+OK FrobeniusIntrinsicCover
+START FrobeniusDescent
+START FrobeniusRationalValuations
+OK FrobeniusRationalValuations
+START FrobeniusRationalHeight
+OK FrobeniusDescent
+START FrobeniusRectangles
+OK FrobeniusRationalHeight
+START FrobeniusRationalCharts
+OK FrobeniusRectangles
+START FrobeniusPolynomialHeight
+OK FrobeniusRationalCharts
+START FrobeniusRationalPBasis
+OK FrobeniusPolynomialHeight
+START FrobeniusHeightComparison
+OK FrobeniusRationalPBasis
+OK FrobeniusHeightComparison
+START FrobeniusOrbitRings
+OK FrobeniusOrbitRings
+START FrobeniusSpecialization
+OK FrobeniusSpecialization
+START FrobeniusRationalSST
+OK FrobeniusRationalSST
+START FrobeniusSeparablePBasis
+OK FrobeniusSeparablePBasis
+START FrobeniusDedekindCharts
+OK FrobeniusDedekindCharts
+START FrobeniusInverseParameter
+OK FrobeniusInverseParameter
+START FrobeniusFunctionFieldCharts
+OK FrobeniusFunctionFieldCharts
+START FrobeniusDivisorDegrees
+OK FrobeniusDivisorDegrees
+START FrobeniusBoundedPoles
+START FrobeniusLocalNorms
+OK FrobeniusBoundedPoles
+OK FrobeniusLocalNorms
+START FrobeniusNormTransport
+START FrobeniusUnweightedNorm
+OK FrobeniusNormTransport
+START FrobeniusBasePlace
+OK FrobeniusUnweightedNorm
+OK FrobeniusBasePlace
+START FrobeniusGlobalHeight
+OK FrobeniusGlobalHeight
+START FrobeniusFunctionFieldNorthcott
+OK FrobeniusFunctionFieldNorthcott
+START FrobeniusGeneralNorthcott
+START FrobeniusFunctionFieldSST
+OK FrobeniusGeneralNorthcott
+START FrobeniusMultivariateValuations
+OK FrobeniusFunctionFieldSST
+START FrobeniusSeparatingPresentation
+OK FrobeniusMultivariateValuations
+START FrobeniusMultivariateHeight
+OK FrobeniusSeparatingPresentation
+START FrobeniusMultivariatePresentation
+OK FrobeniusMultivariateHeight
+START FrobeniusMultivariatePBasis
+OK FrobeniusMultivariatePresentation
+OK FrobeniusMultivariatePBasis
+START FrobeniusMultivariateCharts
+OK FrobeniusMultivariateCharts
+START FrobeniusDiscreteModels
+START FrobeniusMultivariateSST
+OK FrobeniusDiscreteModels
+START FrobeniusLocalExtension
+OK FrobeniusMultivariateSST
+OK FrobeniusLocalExtension
+START FrobeniusExtensionHeight
+OK FrobeniusExtensionHeight
+START FrobeniusExtensionModels
+OK FrobeniusExtensionModels
+START FrobeniusExtensionInfinity
+OK FrobeniusExtensionInfinity
+START FrobeniusMultivariateExtensionSST
+OK FrobeniusMultivariateExtensionSST
+START FrobeniusFinitelyGeneratedSST
+OK FrobeniusFinitelyGeneratedSST
+START FrobeniusFunctionFieldFoundation
+OK FrobeniusFunctionFieldFoundation
+DONE 60 FAIL/BLOCKED 0

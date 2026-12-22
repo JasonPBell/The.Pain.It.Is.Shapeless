@@ -1,4 +1,9 @@
-import FrobeniusAuxiliarySpaces
+module
+
+public import FrobeniusAuxiliarySpaces
+
+@[expose] public section
+
 
 /-! # Constructing the auxiliary spaces inside the scaled cover -/
 noncomputable section

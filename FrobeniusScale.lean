@@ -1,4 +1,9 @@
-import FrobeniusCover
+module
+
+public import FrobeniusCover
+
+@[expose] public section
+
 
 /-! # Choosing the Frobenius scale
 

@@ -1,4 +1,9 @@
-import FrobeniusNormTransport
+module
+
+public import FrobeniusNormTransport
+
+@[expose] public section
+
 
 /-! The finite base primes, and the reciprocal chart at infinity. -/
 noncomputable section
