@@ -73,8 +73,12 @@ status:
   axioms: ["propext", "Classical.choice", "Quot.sound"]
   sorry_count: 0
   notes: >-
-    Both selected Solution declarations were compiled and audited in Lean
-    4.34.1. The two intentional statement holes in Challenge.lean are
+    In the historical pre-upgrade snapshot, both selected Solution
+    declarations were compiled and audited using Lean v4.34.1 and
+    Mathlib commit d13f23b723b8a846827a245b89c10fc7d3f11612.
+    Palomar subsequently verified both selected declarations using
+    Lean v4.35.0-rc2 and Mathlib commit
+    065356127b1dc0016f66b7283ce0ce2c4055aa55. The two intentional statement holes in Challenge.lean are
     separate from the proved Solution and its imports.
 
 automation:

@@ -16,8 +16,8 @@ Version 2.1.0 — December 22, 2026. Palomar submission layout.
   with `PalomarFrobenius.finite_of_fg_trdeg_zero` covering the finite case.
 - The comparison configuration is `comparator.json`. Both declarations
   are selected; no definition holes are used.
-- The Lean version is v4.34.1. Mathlib v4.34.1 is pinned at
-  `d13f23b723b8a846827a245b89c10fc7d3f11612`, and the manifest pins
+- The Lean version is v4.35.0-rc2. Mathlib v4.35.0-rc2 is pinned at
+  `065356127b1dc0016f66b7283ce0ce2c4055aa55`, and the manifest pins
   Mathlib's dependencies.
 - Licence: Apache-2.0. See `formalization.yaml` for the provenance and
   AI-assisted development disclosure.
@@ -64,8 +64,11 @@ To rebuild from a checkout with Lean installed via elan:
 
 The checked-in manifest pins the dependencies. Local compilation used the
 pinned compiler and cached Mathlib modules directly in dependency order.
-A fresh networked Lake build and Palomar's official Comparator and
-independent-kernel verification have not yet been run.
+Palomar's mechanical verification passed for both selected
+declarations using Lean v4.35.0-rc2 and Mathlib commit
+`065356127b1dc0016f66b7283ce0ce2c4055aa55`.
+The automated editorial review on December 23, 2026 identified
+no blocking problems.
 
 ## Version 2.0 (historical)
 
@@ -75,7 +78,11 @@ The noneffective scaled Schmidt subspace theorem is proved over every
 finitely generated extension of a finite field of positive transcendence
 degree, with the transcendence-degree-zero case separately shown to be
 finite and vacuous for large-height solutions. This extends the 1.0
-global-function-field result. Lean and Mathlib are pinned to v4.34.1.
+global-function-field result. This historical snapshot used Lean
+v4.34.1 and Mathlib commit
+`d13f23b723b8a846827a245b89c10fc7d3f11612`.
+The compilation and axiom audit described below pertain to that
+historical snapshot, not the current Palomar-verified version.
 
 ## Build and verification
 
